@@ -1,0 +1,28 @@
+name: RustCore
+main: rustcl\core\RustCore
+version: 1.0.0
+api: 5.0.0
+author: LiteTM
+authors: [PhrqndyDevs, LiteTM]
+description: "Practice core (FFA, duels, cosmetics) for RustCL networks. Port of LiteCore by LiteTM (LiteTeam)."
+softdepend: [RustBridge, RustBridgeLBF, RankSystem]
+
+permissions:
+  rustcore.lobby:
+    description: "Use /spawn"
+    default: true
+  rustcore.duel:
+    description: "Use /duel and /accept"
+    default: true
+  rustcore.ping:
+    description: "Use /ping"
+    default: true
+  rustcore.staff:
+    description: "Build in the lobby and FFA worlds (creative mode only)"
+    default: op
+  rustcore.fly:
+    description: "Use /fly in the lobby"
+    default: op
+  rustcore.nick:
+    description: "Use /nick and /customnick"
+    default: op

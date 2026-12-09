@@ -1,0 +1,40 @@
+# RustCore config. RustCore is the RustCL port of LiteCore by LiteTM (LiteTeam).
+# On RustCL, edit this file in templates/<template>/plugin_data/RustCore/config.yml:
+# servers that are not static start from a fresh copy of the template every time.
+# The practice lobby is the server's default world (server.properties: level-name).
+
+# Branding shown in chat, the sidebar title and the welcome message
+server-name: RustCore
+server-ip: play.yourserver.net
+discord: discord.gg/yourinvite
+
+# RustCL
+# shared-stats: keep player stats in <cloud>/storage/rustcore/, so they survive restarts
+# and every RustCore server of the network shares them. false = plugin_data/RustCore/players/.
+shared-stats: true
+# hub-item: a nether star in the lobby hotbar that sends players to the RustCL lobby server.
+hub-item: true
+
+# FFA world folder names (in the template's worlds/ folder)
+ffa-nodebuff: ffa_nodebuff
+ffa-sumo: ffa_sumo
+ffa-build: ffa_build
+ffa-midfight: ffa_midfight
+
+# Gameplay
+ffa-kill-coins: 10
+combat-seconds: 10
+pearl-cooldown-seconds: 15
+build-block-seconds: 10
+boxing-hits-to-win: 100
+duel-request-seconds: 30
+starting-elo: 1000
+
+# Particle trail prices in coins (one FFA kill = ffa-kill-coins).
+# Trails: Flame, Hearts, Emerald, Storm, Lava, Portal, Crit, Smoke, Snow, Magic, Redstone, Rain, RedDust, BlueDust
+# trail-price-<Trail> overrides the default for one trail.
+trail-price-default: 50
+trail-price-Smoke: 20
+trail-price-Rain: 20
+trail-price-Hearts: 80
+trail-price-Flame: 80
