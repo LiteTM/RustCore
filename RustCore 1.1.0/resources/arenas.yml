@@ -1,0 +1,33 @@
+# RustCore duel arenas: one template world per mode, in the template's worlds/ folder.
+# Each duel copies the template world to a temporary world and deletes the copy when the duel ends.
+# Positions are x:y:z. void-y: players below this height lose (sumo) or respawn (bedfight).
+# A missing spawn, or one outside the world, cancels the duel with a message.
+
+sumo:
+  world: examplesumoworld
+  spawn1: "100.5:65:100.5"
+  spawn2: "110.5:65:100.5"
+  void-y: 60
+
+nodebuff:
+  world: examplenodebuffworld
+  spawn1: "100.5:65:100.5"
+  spawn2: "140.5:65:100.5"
+
+midfight:
+  world: examplemidfightworld
+  spawn1: "100.5:65:100.5"
+  spawn2: "140.5:65:100.5"
+
+boxing:
+  world: exampleboxingworld
+  spawn1: "100.5:65:100.5"
+  spawn2: "120.5:65:100.5"
+
+bedfight:
+  world: examplebedfightworld
+  spawn1: "100.5:65:130.5"
+  spawn2: "100.5:65:70.5"
+  bed1: "100.5:65:135.5"
+  bed2: "100.5:65:65.5"
+  void-y: 50
